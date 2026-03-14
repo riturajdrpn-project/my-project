@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MessageDetail"
+    android:background="@drawable/msg">
+
+    <LinearLayout
+        android:id="@+id/linear1"
+        android:layout_width="match_parent"
+        android:layout_height="50sp"
+        android:background="@color/darkgreen"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="10sp"
+
+        >
+
+        <ImageView
+            android:id="@+id/btnback"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_baseline_arrow_back_24"></ImageView>
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/userprofile"
+            android:layout_width="40sp"
+            android:layout_height="40sp"
+            android:padding="5sp"
+            android:src="@drawable/bipic"
+            app:civ_border_color="@color/sky"></de.hdodenhof.circleimageview.CircleImageView>>
+
+        <TextView
+            android:id="@+id/username"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5sp"
+            android:text="Hello Mr."
+            android:textColor="@color/white"
+            android:textSize="22sp"></TextView>
+
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclemsg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/linear2"
+        android:layout_below="@id/linear1">
+
+    </androidx.recyclerview.widget.RecyclerView>
+
+    <LinearLayout
+        android:id="@+id/linear2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+
+        android:orientation="horizontal"
+        android:weightSum="6"
+        >
+        <EditText
+            android:layout_width="0sp"
+            android:layout_height="40sp"
+            android:id="@+id/usermsg"
+            android:background="@drawable/messageboxbg"
+            android:layout_weight="5"
+            android:paddingLeft="10sp"
+            android:hint="Type msg here....."
+            ></EditText>
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:layout_width="0sp"
+            android:layout_height="40sp"
+            android:layout_marginLeft="15dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_baseline_send_24"
+            android:background="#ffac65"
+            app:civ_border_color="@color/lightgreen"
+            android:id="@+id/sendmsg"
+            ></de.hdodenhof.circleimageview.CircleImageView>
+
+    </LinearLayout>
+</RelativeLayout>
